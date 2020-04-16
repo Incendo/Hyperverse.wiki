@@ -26,6 +26,11 @@ Description: Whether or not players should respawn at their beds/global spawn, o
 Values: `true`, `false`\
 Default: `false`
 
+**pvp**:\
+Description: Whether or not player vs. player combat is enabled in the world\
+Values: `true`, `false`\
+Default: `true`
+
 # Game Rules
 
 Hyperverse allows you to configure all vanilla game rules ([here](https://minecraft.gamepedia.com/Commands/gamerule) is a list) per world.
