@@ -1,0 +1,33 @@
+# Flags
+
+Flags allow you to customize per-world options. A flag in Hypeverse 
+is a world property with a well defined value type.
+
+Flags are set using the `/world flag set <flag> <value>` command, and
+a flag can be unset using `/world flag remove <flag>`
+
+## Available Flags
+
+These flags are currently implemented:
+
+**force-spawn**:\
+Description: Whether or not players should be teleported to the world spawn each time they enter the world\
+Note: This flag is only used when `persist-locations` is enabled in the configuration file\
+Values: `true`/`false`\
+Default: `false`
+
+**gamemode**:\
+Description: World gamemode. This is enforced when a player enters a world.\
+Values: `survival`, `creative`, `adventure`, `spectator`\
+Default: `survival`
+
+**local-respawn**:\
+Description: Whether or not players should respawn at their beds/global spawn, or respawn in this world if they die inside it\
+Values: `true`, `false`\
+Default: `false`
+
+# Game Rules
+
+Hyperverse allows you to configure all vanilla game rules ([here](https://minecraft.gamepedia.com/Commands/gamerule) is a list) per world.
+
+Use `/world gamerule set <rule> <value` to set a game rule, and `/world gamerule remove <rule>` to remove it.
