@@ -1,0 +1,16 @@
+Hyperverse has a pretty limited set of global configuration options,
+as most stuff is done on a per-world basis using flags and game rules.
+
+This page covers the global options, there is a separate wiki page for
+flags and game rules.
+
+```yaml
+worlds:
+  # Whether or not worlds should be automatically imported
+  # into Hyperverse on load
+  import-automatically: true
+  # Whether or not player locations should be saved
+  # to the database, and be used when a player
+  # teleports between worlds
+  persist-locations: true
+```
