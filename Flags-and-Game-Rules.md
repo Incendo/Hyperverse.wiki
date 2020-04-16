@@ -36,6 +36,11 @@ Description: Whether or not player vs. entity combat is enabled in the world\
 Values: `true`, `false`\
 Default: `true`
 
+**world-permission**:\
+Description: Permission node required to visit the world\
+Values: Strings containing alphanumerical characters, -, _ and .\
+Default: ""
+
 # Game Rules
 
 Hyperverse allows you to configure all vanilla game rules ([here](https://minecraft.gamepedia.com/Commands/gamerule) is a list) per world.
