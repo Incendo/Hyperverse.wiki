@@ -1,6 +1,6 @@
 # Flags
 
-Flags allow you to customize per-world options. A flag in Hypeverse 
+Flags allow you to customize per-world options. A flag in Hyperverse 
 is a world property with a well defined value type.
 
 Flags are set using the `/world flag set <flag> <value>` command, and
