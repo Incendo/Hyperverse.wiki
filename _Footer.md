@@ -1,0 +1,1 @@
+Hyperverse Wiki. © IntellectualSites 2020
