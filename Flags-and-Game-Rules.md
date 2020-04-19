@@ -42,7 +42,12 @@ Values: Strings containing alphanumerical characters, -, _ and .\
 Default: ""
 
 **nether**:\
-Description: Decided which world this world's nether portals link to\
+Description: Decides which world this world's nether portals link to\
+Values: World names. "disabled" to disable. Remove for vanilla behaviour.\
+Default: ""
+
+**end**:\
+Description: Decides which world this world's end portals link to\
 Values: World names. "disabled" to disable. Remove for vanilla behaviour.\
 Default: ""
 
