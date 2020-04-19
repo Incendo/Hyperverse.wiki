@@ -41,6 +41,11 @@ Description: Permission node required to visit the world\
 Values: Strings containing alphanumerical characters, -, _ and .\
 Default: ""
 
+**nether**:\
+Description: Decided which world this world's nether portals link to\
+Values: World names. "disabled" to disable. Remove for vanilla behaviour.\
+Default: ""
+
 # Game Rules
 
 Hyperverse allows you to configure all vanilla game rules ([here](https://minecraft.gamepedia.com/Commands/gamerule) is a list) per world.
