@@ -53,6 +53,6 @@ Default: ""
 
 # Game Rules
 
-Hyperverse allows you to configure all vanilla game rules ([here](https://minecraft.gamepedia.com/Commands/gamerule) is a list) per world.
+Hyperverse allows you to configure most vanilla game rules ([here](https://minecraft.gamepedia.com/Commands/gamerule) is a list) per world.
 
-Use `/world gamerule set <rule> <value` to set a game rule, and `/world gamerule remove <rule>` to remove it.
+Use `/world gamerule set <rule> <value>` to set a game rule, and `/world gamerule remove <rule>` to remove it.
