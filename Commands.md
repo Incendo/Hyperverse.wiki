@@ -37,8 +37,14 @@ Description: Unload a loaded world
 
 **/hyperverse delete**:\
 Usage: `/hv delete <world>`\
-Permission: `hyperverse.delete`
+Permission: `hyperverse.delete`\
 Description: Delete a world
+
+**/hyperverse import**:\
+Usage: `/hv import <world> <generator>`\
+Alias: `/hvimport`
+Permission: `hyperverse.import`\
+Description: Import a world
 
 ### Settings
 
