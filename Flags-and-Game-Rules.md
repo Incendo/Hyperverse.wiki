@@ -51,6 +51,11 @@ Description: Decides which world this world's end portals link to\
 Values: World names. "disabled" to disable. Remove for vanilla behaviour.\
 Default: ""
 
+**difficulty**:\
+Description: World difficulty\
+Values: `peaceful`, `easy`, `normal` and `hard`\
+Default: `normal`
+
 # Game Rules
 
 Hyperverse allows you to configure most vanilla game rules ([here](https://minecraft.gamepedia.com/Commands/gamerule) is a list) per world.
