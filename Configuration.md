@@ -19,3 +19,8 @@ language-code=en
 ```
 
 All messages can be configured in the `plugins/Hyperverse/messages_en.conf` file. If you use another language code, then you will need to edit the appropriate file.
+
+
+### Translation Files
+- German (`de`), provided by @aurorasmiles
+- Swedish (`sv`), provided by @Sauilitired
