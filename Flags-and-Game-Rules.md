@@ -4,7 +4,7 @@ Flags allow you to customize per-world options. A flag in Hyperverse
 is a world property with a well defined value type.
 
 Flags are set using the `/world flag set <world> <flag> <value>` command, and
-a flag can be unset using `/world flag remove <flag>`
+a flag can be unset using `/world flag remove <world> <flag>`
 
 ## Available Flags
 
