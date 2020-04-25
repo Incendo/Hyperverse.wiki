@@ -24,3 +24,4 @@ All messages can be configured in the `plugins/Hyperverse/messages_en.conf` file
 ### Translation Files
 - German (`de`), provided by [@aurorasmiles](https://github.com/aurorasmiles)
 - Swedish (`sv`), provided by [@Sauilitired](https://github.com/Sauilitired)
+- Traditional Chinese (`cn`), provided by [@md5sha256](https://github.com/md5sha256)
