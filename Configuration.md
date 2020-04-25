@@ -16,4 +16,4 @@ persist-locations=true
 language-code=en
 ```
 
-All messages can be configured in the `plugins/Hyperverse/messages.conf` file.
+All messages can be configured in the `plugins/Hyperverse/messages_en.conf` file. If you use another language code, then you will need to edit the appropriate file.
