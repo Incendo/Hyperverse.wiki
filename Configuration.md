@@ -22,5 +22,5 @@ All messages can be configured in the `plugins/Hyperverse/messages_en.conf` file
 
 
 ### Translation Files
-- German (`de`), provided by @aurorasmiles
-- Swedish (`sv`), provided by @Sauilitired
+- German (`de`), provided by [@aurorasmiles](https://github.com/aurorasmiles)
+- Swedish (`sv`), provided by [@Sauilitired](https://github.com/Sauilitired)
