@@ -14,7 +14,7 @@ persist-locations=true
 # Whether or player profile groups are enabled
 grouped-inventories=false
 # Language code used to resolve translations
-# Currently supported: en, sv, de
+# Currently supported: en, sv, de, cn
 language-code=en
 ```
 
