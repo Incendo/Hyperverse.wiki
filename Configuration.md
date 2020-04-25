@@ -11,6 +11,9 @@ import-automatically=true
 keep-loaded=false
 # Whether or not player locations should be saved to the database, and be used when a player teleports between worlds
 persist-locations=true
+# Language code used to resolve translations
+# Currently supported: en, sv, de
+language-code=en
 ```
 
 All messages can be configured in the `plugins/Hyperverse/messages.conf` file.
