@@ -1,4 +1,4 @@
-#### [Home](https://github.com/Incendo/Hyperverse/wiki)
+### [Home](https://github.com/Incendo/Hyperverse/wiki)
 ### Information
 - [Installation](https://github.com/Sauilitired/Hyperverse/wiki/Installation)
 - [Commands](https://github.com/Sauilitired/Hyperverse/wiki/Commands)
