@@ -1,77 +1,126 @@
-# Hyperverse Commands
+# Command Reference
 
-### Informational
-
-**/hyperverse**:\
-Aliases: `/hv`, `/world`, `/worlds`\
-Permission: `hyperverse.worlds`\
-Description: Help menu
-
-**/hyperverse list**:\
-Aliases: `/hv list`, `/world list`, `/worlds list`, `/hvl`\
-Permission: `hyperverse.list`\
-Description: List worlds
-
-**/hyperverse info**:\
-Usage: `/hv info <world>`\
-Aliases: `/hv i`, `world i`, `/worlds i`, `/hvi`\
-Permission: `hyperverse.info`\
-Description: Show world information
-
-### World Management
-
-**/hyperverse create**:\
-Usage: `/hv create <world> [generator: plugin name, vanilla][:[args]] [type: overworld, nether, end] [seed]  [generate-structures: true, false] [settings...]`\
-Permission: `hyperverse.create`\
-Description: Create a new world
-
-**/hyperverse load**:\
-Usage: `/hv load <world>`\
-Permission: `hyperverse.load`\
-Description: Load an unloaded world
-
-**/hyperverse unload**:\
-Usage: `/hv unload <world>`\
-Permission: `hyperverse.unload`\
-Description: Unload a loaded world
-
-**/hyperverse delete**:\
-Usage: `/hv delete <world>`\
-Permission: `hyperverse.delete`\
-Description: Delete a world
-
-**/hyperverse import**:\
-Usage: `/hv import <world> <generator>`\
-Alias: `/hvimport`
-Permission: `hyperverse.import`\
-Description: Import a world
-
-### Settings
-
-**/hyperverse flag set**:\
-Usage: `/hv flag set <flag> <value>`\
-Permission: `hyperverse.flag.set`\
-Description: Set a world flag
-
-**/hyperverse flag remove**:\
-Usage: `/hv flag remove <flag>`\
-Permission: `hyperverse.flag.set`\
-Description: Remove a world flag
-
-**/hyperverse gamerule set**:\
-Usage: `/hv gamerule set <rule> <value>`\
-Permission: `hyperverse.gamerule.set`\
-Description: Set a world game rule
-
-**/hyperverse gamerule remove**:\
-Usage: `/hv gamerule remove <rule>`\
-Permission: `hyperverse.gamerule.set`\
-Description: Remove a world game rule
-
-### Misc
-
-**/hyperverse teleport**:\
-Usage: `/hv teleport <worlds>`\
-Aliases: `/hv tp`, `/world tp`, `/worlds tp`, `/hvtp`\
+| Command | Permission | Aliases |
+|------------|------------|---------|
+|`/hyperverse`|`hyperverse.worlds`|`/hv`, `/worlds`, `/world`|
+## Misc
+**/hvtp**\
 Permission: `hyperverse.teleport`\
-Description: Teleport to a world
+Aliases: `hyperverse teleport`, `hyperverse tp`\
+Description: Teleport between hyperverse worlds\
+Syntax: `/hvtp <world>`
+
+**/hvtp**\
+Permission: `hyperverse.teleport.other`\
+Aliases: `hyperverse teleport`, `hyperverse tp`\
+Description: Teleport between hyperverse worlds\
+Syntax: `/hvtp <world> <players>`
+
+**/hvtpgroup**\
+Permission: `hyperverse.teleportgroup`\
+Aliases: `hyperverse teleportgroup`\
+Description: Teleport to the last saved location in a specified profile-group\
+Syntax: `/hvtp <world> <players>`
+
+**/hvf**\
+Permission: `hyperverse.find`\
+Aliases: `hvfind`, `hyperverse find`, `hyperverse where`\
+Description: See what world a player is in\
+Syntax: `/hvf <player>`
+
+**/hvwho**\
+Permission: `hyperverse.who`\
+Aliases: `hyperverse who`\
+Description: Find the current players in a world\
+Syntax: `/hvwho [world]`
+
+**/hvreload**\
+Permission: `hyperverse.reload`\
+Aliases: `hyperverse reload`\
+Description: Reload the Hyperverse configuration files
+
+**/hyperverse debugpaste**\
+Permission: `hyperverse.debugpaste`\
+Description: Create a debug paste. This will upload your configuration files to Athion. Beware!
+
+**/hyperverse multiverse**\
+Permission: `hyperverse.plugin.import`\
+Description: Import Multiverse configurations
+
+**/hyperverse myworlds**\
+Permission: `hyperverse.plugin.import`\
+Description: Import MyWorlds configurations
+
+**/hyperverse plugin**\
+Permission: ` `\
+Description: Show plugin plugin information
+
+## Informational
+**/hvl**\
+Permission: `hyperverse.list`\
+Aliases: `hyperverse list`, `hyperverse l`, `hyperverse worlds`\
+Description: List Hyperverse worlds
+
+**/hvi**\
+Permission: `hyperverse.info`\
+Aliases: `hyperverse info`, `hyperverse i`\
+Description: View world info\
+Syntax: `/hvi <world>`
+
+## Management
+**/hyperverse create**\
+Permission: `hyperverse.create`\
+Description: Create a new world\
+Syntax: `/hyperverse create <world> [generator: plugin name, vanilla][:[args]] [type: overworld, nether, end] [seed] [generate-structures: true, false] [features: normal, flat, amplified, bucket] [settings...]`
+
+**/hvimport**\
+Permission: `hyperverse.import`\
+Aliases: `hyperverse import`\
+Description: Import a world into Hyperverse\
+Syntax: `/hvimport <worldName> <generator> [worldType=over_world]`
+
+**/hyperverse unload**\
+Permission: `hyperverse.unload`\
+Description: Unload a world\
+Syntax: `/hyperverse unload <world>`
+
+**/hyperverse load**\
+Permission: `hyperverse.load`\
+Description: Load a world\
+Syntax: `/hyperverse load <world>`
+
+**/hyperverse flag set**\
+Permission: `hyperverse.flag.set`\
+Description: Set a world flag\
+Syntax: `/hyperverse flag set <hyperWorld> <flag> <value>`
+
+**/hyperverse flag remove**\
+Permission: `hyperverse.flag.set`\
+Description: Remove a world flag\
+Syntax: `/hyperverse flag remove <hyperWorld> <flag>`
+
+**/hyperverse flag info**\
+Permission: `hyperverse.flag.info`\
+Description: Remove a world flag\
+Syntax: `/hyperverse flag info <hyperWorld> <flag>`
+
+**/hyperverse gamerule set**\
+Permission: `hyperverse.gamerule.set`\
+Description: Set a world game rule\
+Syntax: `/hyperverse gamerule set <hyperWorld> <gameRule> <value>`
+
+**/hyperverse gamerule remove**\
+Permission: `hyperverse.gamerule.set`\
+Description: Remove a world game rule\
+Syntax: `/hyperverse gamerule remove <hyperWorld> <gameRule>`
+
+**/hyperverse delete**\
+Permission: `hyperverse.delete`\
+Description: Delete a world\
+Syntax: `/hyperverse delete <hyperWorld> [deleteDirectory=false]`
+
+**/hyperverse regenerate**\
+Permission: `hyperverse.regenerate`\
+Aliases: `hyperverse regen`\
+Description: Regenerate a world\
+Syntax: `/hyperverse regenerate <world> [randomiseSeed=false]`
