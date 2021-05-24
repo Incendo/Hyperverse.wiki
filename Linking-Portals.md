@@ -1,3 +1,6 @@
+**This page purely discusses how to emulate vanilla portal behaviour. If you want custom portals with custom
+behaviour, we highly recommend that you use [Advanced Portals](https://www.spigotmc.org/resources/advanced-portals.14356/). It has been tested with Hyperverse, and it is a wonderful plugin**
+
 Hyperverse allows you to link nether and end portals between different worlds, to emulate the vanilla behaviour
 of these portals.
 
