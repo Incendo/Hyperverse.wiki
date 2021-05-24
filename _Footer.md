@@ -1,1 +1,1 @@
-Hyperverse Wiki © IntellectualSites 2020
+Hyperverse Wiki © Incendo 2021
