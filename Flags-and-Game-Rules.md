@@ -6,6 +6,14 @@ is a world property with a well defined value type.
 Flags are set using the `/world flag set <world> <flag> <value>` command, and
 a flag can be unset using `/world flag remove <world> <flag>`
 
+For more complex and fine tuned control it is highly recommended to use [WorldGuard](https://dev.bukkit.org/projects/worldguard). Hyperverse is first and foremost a world 
+management plugin, and so it will not allow you to control specific damage causes, whether
+block physics is enabled, etc.
+
+Spigot (and Paper) already allow you to configure world settings per world. Because of this,
+Hyperverse will not include settings that change crop growth rates, etc, as that can already
+be fined tuned on a per-world basis.
+
 ## Available Flags
 
 These flags are currently implemented:
@@ -17,7 +25,7 @@ Values: `true`/`false`\
 Default: `false`
 
 **gamemode**:\
-Description: World gamemode. This is enforced when a player enters a world.\
+Description: World gamemode. This is enforced when a player enters a world. Give players the permission `hyperverse.override.gamemode` to prevent their gamemode from changing when they switch worlds.\
 Values: `survival`, `creative`, `adventure`, `spectator`\
 Default: `survival`
 
@@ -55,6 +63,31 @@ Default: ""
 Description: World difficulty\
 Values: `peaceful`, `easy`, `normal` and `hard`\
 Default: `normal`
+
+**creature-spawn**:\
+Description: Whether or not docile/neutral creatures are allowed to spawn\
+Values: `true`, `false`\
+Default: `true`
+
+**mob-spawn**:\
+Description: Whether or not hostile creatures are allowed to spawn\
+Values: `true`, `false`\
+Default: `true`
+
+**respawn-world**:\
+Description: The world you respawn in if local-respawn is disabled\
+Values: World names.\
+Default: ""
+
+**ignore-beds**:\
+Description: Ignore bed spawn points\
+Values: `true`, `false`\
+Default: `false`
+
+**alias**:\
+Description: Changes the world display name. Accepts color codes like `<green>name</green>`. See [MiniMessage](https://github.com/MiniDigger/MiniMessage) for more information on formatting.\
+Values: Strings.\
+Default: ""
 
 # Game Rules
 
